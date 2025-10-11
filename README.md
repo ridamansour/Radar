@@ -164,4 +164,5 @@ print(f"IOAI Radar Score: {score:.6f}")
 ## References
 
 * [IOAI 2025](https://ioai-official.org)
+* [IOAI 2025 GitHub Repo] (https://github.com/IOAI-official/IOAI-2025/)
 * UNet architecture: Ronneberger et al., *U-Net: Convolutional Networks for Biomedical Image Segmentation*, 2015.
